@@ -1,0 +1,6 @@
+{
+  "name": "澄心看板 · 个人计划与当下专注",
+  "description": "极简护眼的个人计划与当下专注看板，自动精选此刻最该做的一件事，配合 25 分钟番茄专注、分组全景视图、本地自动保存与 JSON 备份恢复。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
